@@ -1,0 +1,73 @@
+body{
+  font-family:'Kanit Light', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 100%;
+}
+
+header{
+  background-color:whitesmoke;
+}
+
+nav {
+  background-color: goldenrod;
+  padding: 10px;
+  text-align: center;
+  display: inline-block;
+  width: 80%;
+}
+
+nav a{
+  text-decoration: none;
+  /* padding-inline: 5%; */
+}
+
+header img{
+  width:10%;
+}
+
+main {
+  background-color: whitesmoke;
+  font-size: 90%;
+  margin-top: -23px;
+}
+
+footer {
+  background-color: goldenrod;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+li{
+  font-family: 'Kanit Medium', Arial;
+  display:inline-block;
+  width: 25%;
+}
+
+h1 {
+  text-align: left;
+  font-family: fantasy;
+  color: darkgoldenrod;
+}
+
+p{
+  line-height:120%;
+}
+
+.current{
+  text-transform: uppercase;
+  font-weight: bolder;
+  color:white;
+}
+
+main div{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  justify-items: center;
+  row-gap: 20px;
+  align-items: center;
+}
+
+main img{
+  width: 80%;
+}
